@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Result" format=3 uid="uid://blbwpmhx64cyl"]
+
+[ext_resource type="Script" uid="uid://cdy7hqa4ku632" path="res://Results/Result.gd" id="1_oubcj"]
+
+[resource]
+script = ExtResource("1_oubcj")
+result_text = "You feel bad for playing games, you could've been productive..."
+ticket_base_value = -5
+metadata/_custom_type_script = "uid://cdy7hqa4ku632"

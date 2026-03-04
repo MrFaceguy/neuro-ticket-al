@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://bli7fhfnt8ncl"]
+
+[ext_resource type="Script" uid="uid://bhpc0lkojovi5" path="res://ui_script.gd" id="1_xepw1"]
+[ext_resource type="PackedScene" uid="uid://6gg1hb5wfo4w" path="res://vicinity.tscn" id="2_01qxy"]
+
+[sub_resource type="Theme" id="Theme_xepw1"]
+default_font_size = 40
+
+[node name="UI" type="Control" unique_id=833837889]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xepw1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=927859104]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.31122798, 0.11726516, 0.0023711375, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1706724821]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1164611487]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1090608434]
+layout_mode = 2
+text = "100 Tickets"
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=2137905235]
+layout_mode = 2
+text = "Goober McGee"
+
+[node name="Label2" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=519933276]
+layout_mode = 2
+text = "Time of Day:"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1653100475]
+layout_mode = 2
+text = "Afternoon"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1189763932]
+layout_mode = 2
+text = "Hygiene:"
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=578082737]
+layout_mode = 2
+text = "Adequate"
+horizontal_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=905649365]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/VBoxContainer2" unique_id=2002134391]
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.9980523, 0, 0.20718327, 1)
+
+[node name="Vicinity" parent="HBoxContainer/VBoxContainer2/ColorRect" unique_id=1847924558 instance=ExtResource("2_01qxy")]
+layout_mode = 1
+
+[node name="ColorRect2" type="ColorRect" parent="HBoxContainer/VBoxContainer2/ColorRect" unique_id=344161602]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -83.91
+offset_bottom = -17.910034
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 3
+color = Color(0, 0, 0, 0.63529414)
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/ColorRect/ColorRect2" unique_id=430228301]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = -11.5
+offset_right = 15.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "You did thing!"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer2" unique_id=338158210]
+layout_mode = 2
+alignment = 1
+
+[node name="Bedroom Button" type="Button" parent="HBoxContainer/VBoxContainer2/HBoxContainer" unique_id=641784357]
+layout_mode = 2
+theme = SubResource("Theme_xepw1")
+text = "Bedroom"
+
+[node name="Bathroom Button" type="Button" parent="HBoxContainer/VBoxContainer2/HBoxContainer" unique_id=1303554022]
+layout_mode = 2
+theme = SubResource("Theme_xepw1")
+text = "Bathroom"
+
+[node name="Kitchen Button" type="Button" parent="HBoxContainer/VBoxContainer2/HBoxContainer" unique_id=439582550]
+layout_mode = 2
+theme = SubResource("Theme_xepw1")
+text = "Kitchen"
+
+[node name="Outside Button" type="Button" parent="HBoxContainer/VBoxContainer2/HBoxContainer" unique_id=862323470]
+layout_mode = 2
+theme = SubResource("Theme_xepw1")
+text = "Outside"
+
+[connection signal="button_up" from="HBoxContainer/VBoxContainer2/HBoxContainer/Bedroom Button" to="." method="_on_bedroom_button_button_up"]

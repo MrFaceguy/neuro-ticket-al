@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Option" format=3 uid="uid://dchifkcblgdlb"]
+
+[ext_resource type="Script" uid="uid://cdy7hqa4ku632" path="res://Results/Result.gd" id="1_gcjqg"]
+[ext_resource type="Script" uid="uid://b0unnigrticnt" path="res://Options/Option.gd" id="2_561tg"]
+[ext_resource type="Resource" uid="uid://cl2st6hyeh0ys" path="res://Results/Content Creation-Good.tres" id="2_cqg5f"]
+
+[resource]
+script = ExtResource("2_561tg")
+option_name = "Content Creation"
+outcome_array = Array[ExtResource("1_gcjqg")]([ExtResource("2_cqg5f")])
+outcome_chance_array = Array[int]([100])
+metadata/_custom_type_script = "uid://b0unnigrticnt"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Option" format=3 uid="uid://dldxghaldax3c"]
+
+[ext_resource type="Resource" uid="uid://br0fi5fabw75i" path="res://Results/Gaming-Good.tres" id="1_4voub"]
+[ext_resource type="Script" uid="uid://b0unnigrticnt" path="res://Options/Option.gd" id="1_rr64o"]
+[ext_resource type="Resource" uid="uid://blbwpmhx64cyl" path="res://Results/Gaming-Bad.tres" id="2_2fqog"]
+
+[resource]
+script = ExtResource("1_rr64o")
+option_name = "Gaming"
+outcome_array = [ExtResource("1_4voub"), ExtResource("2_2fqog")]
+outcome_chance_array = [70, 30]
+metadata/_custom_type_script = "uid://b0unnigrticnt"

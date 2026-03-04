@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Location" format=3 uid="uid://c41in15m522g7"]
+
+[ext_resource type="Script" uid="uid://c5crovm01oxfc" path="res://Locations/Location.gd" id="1_105h7"]
+[ext_resource type="Script" uid="uid://b0unnigrticnt" path="res://Options/Option.gd" id="1_mvtpb"]
+[ext_resource type="Resource" uid="uid://dldxghaldax3c" path="res://Options/Bedroom Options/Gaming.tres" id="2_8f0uf"]
+[ext_resource type="Resource" uid="uid://bk36674ek8dhr" path="res://Options/Bedroom Options/Game Dev.tres" id="3_15ych"]
+[ext_resource type="Resource" uid="uid://dchifkcblgdlb" path="res://Options/Bedroom Options/Content Creation.tres" id="4_bwddd"]
+
+[resource]
+script = ExtResource("1_105h7")
+location_name = "Bedroom"
+options_array = Array[ExtResource("1_mvtpb")]([ExtResource("2_8f0uf"), ExtResource("3_15ych"), ExtResource("4_bwddd")])
+metadata/_custom_type_script = "uid://c5crovm01oxfc"

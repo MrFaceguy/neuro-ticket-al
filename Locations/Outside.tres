@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Location" format=3 uid="uid://c4fp2ndidmayx"]
+
+[ext_resource type="Script" uid="uid://b0unnigrticnt" path="res://Options/Option.gd" id="1_ywnnh"]
+[ext_resource type="Script" uid="uid://c5crovm01oxfc" path="res://Locations/Location.gd" id="2_q6356"]
+
+[resource]
+script = ExtResource("2_q6356")
+location_name = "Bathroom"
+metadata/_custom_type_script = "uid://c5crovm01oxfc"

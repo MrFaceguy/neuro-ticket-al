@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b5nfvplrt8hbu"]
+
+[ext_resource type="Script" uid="uid://drve43uo4njlc" path="res://World.gd" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://c5crovm01oxfc" path="res://Locations/Location.gd" id="2_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://bli7fhfnt8ncl" path="res://WIP.tscn" id="2_fj7yv"]
+[ext_resource type="Resource" uid="uid://c41in15m522g7" path="res://Locations/Bedroom.tres" id="3_036b0"]
+
+[node name="World" type="Node" unique_id=394675682]
+script = ExtResource("1_f3sb7")
+location_array = Array[ExtResource("2_aqk2v")]([ExtResource("3_036b0"), null, null, null])
+
+[node name="UI" parent="." unique_id=833837889 instance=ExtResource("2_fj7yv")]
+
+[connection signal="go_to_location" from="UI" to="." method="_on_ui_go_to_location"]

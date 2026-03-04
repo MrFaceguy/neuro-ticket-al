@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Result" format=3 uid="uid://cm4v0cinaw3al"]
+
+[ext_resource type="Script" uid="uid://cdy7hqa4ku632" path="res://Results/Result.gd" id="1_hiilc"]
+
+[resource]
+script = ExtResource("1_hiilc")
+result_text = "You did something you wanted to; and that was to create!"
+ticket_base_value = 15
+metadata/_custom_type_script = "uid://cdy7hqa4ku632"

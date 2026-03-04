@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://6gg1hb5wfo4w"]
+
+[ext_resource type="Script" uid="uid://b0s8xeuwu481u" path="res://vicinity.gd" id="1_7ay1s"]
+[ext_resource type="Resource" uid="uid://c41in15m522g7" path="res://Locations/Bedroom.tres" id="2_0q0bb"]
+
+[node name="Vicinity" type="TextureRect" unique_id=1847924558]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7ay1s")
+current_location = ExtResource("2_0q0bb")
+options_positions = Array[Vector2]([Vector2(300, 200), Vector2(300, 300), Vector2(300, 400)])
